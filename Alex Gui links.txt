@@ -1,0 +1,5 @@
+Scrollable Label how to:
+https://www.geeksforgeeks.org/python/pyqt5-scrollable-label/
+
+python chat application:
+https://www.w3resource.com/python-exercises/pyqt/python-pyqt-widgets-exercise-11.php
